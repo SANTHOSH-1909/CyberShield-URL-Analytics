@@ -57,19 +57,19 @@ Scan any public URL and get real DNS, TLS, header, clickjacking and technology a
 
 | Scanner | Overview |
 |---|---|
-| (![Scanner](image.png)) | (![Overview](image-1.png)) |
+| ![Scanner](image.png) | ![Overview](image-1.png) |
 
 | Headers analysis | Clickjacking test |
 |---|---|
-| (![Headers](image-2.png)) | (![Clickjacking](image-3.png)) |
+| ![Headers](image-2.png) | ![Clickjacking](image-3.png) |
 
 | AI report | PDF report |
 |---|---|
-| (![AI report](image-4.png)) | (![PDF](image-5.png)) |
+| ![AI report](image-4.png) | ![PDF](image-5.png) |
 
 | Dashboard | History |
 |---|---|
-| (![Dashboard](image-7.png)) | (![History](image-6.png)) |
+| ![Dashboard](image-7.png) | ![History](image-6.png) |
 
 ## How it works
 
