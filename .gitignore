@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment & secrets (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+.vite/
+.cache/
+.parcel-cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / tooling
+.puppeteer/
+.local-chromium/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Generated reports & archives
+server/reports-output/
+*.pdf
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
