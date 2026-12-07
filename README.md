@@ -53,8 +53,6 @@ Scan any public URL and get real DNS, TLS, header, clickjacking and technology a
 
 ## Screenshots
 
-> Add your own screenshots to `docs/screenshots/` using these file names.
-
 | Scanner | Overview |
 |---|---|
 | ![Scanner](image.png) | ![Overview](image-1.png) |
